@@ -1,0 +1,84 @@
+.orders-table-container {
+  background: #1a1f3a;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.orders-table-container h2 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table thead {
+  background: #2a3154;
+}
+
+.orders-table th {
+  padding: 12px;
+  text-align: left;
+  color: #a0a0a0;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #2a3154;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.side-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.side-badge.buy {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.side-badge.sell {
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+}
+
+@media (max-width: 768px) {
+  .orders-table {
+    font-size: 12px;
+  }
+  
+  .orders-table th,
+  .orders-table td {
+    padding: 8px 4px;
+  }
+}

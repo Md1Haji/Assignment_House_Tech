@@ -1,0 +1,225 @@
+# ===================================
+# Trading Dashboard .gitignore
+# ===================================
+
+# ============ BACKEND (Go) ============
+
+# Go binaries
+backend/trading-dashboard
+backend/trading-dashboard.exe
+backend/*.exe
+backend/*.dll
+backend/*.so
+backend/*.dylib
+
+# Go test files
+backend/*.test
+backend/*.out
+
+# Go workspace file
+backend/go.work
+
+# Go build cache
+backend/.cache/
+
+# Dependency directories
+backend/vendor/
+
+# Go module download cache
+backend/pkg/
+
+# ============ FRONTEND (React) ============
+
+# Dependencies
+frontend/node_modules/
+frontend/package-lock.json
+frontend/yarn.lock
+frontend/pnpm-lock.yaml
+
+# Production build
+frontend/build/
+frontend/dist/
+
+# Testing
+frontend/coverage/
+
+# React environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/lerna-debug.log*
+frontend/.pnpm-debug.log*
+
+# Misc
+frontend/.DS_Store
+frontend/Thumbs.db
+
+# ============ IDE & EDITORS ============
+
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ, GoLand, WebStorm)
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============ OPERATING SYSTEMS ============
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============ LOGS & DATABASES ============
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ============ TEMPORARY FILES ============
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.cache/
+tmp/
+temp/
+
+# ============ SECURITY ============
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# Secrets
+secrets/
+*.secret
+
+# ============ MISCELLANEOUS ============
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# System files
+.fuse_hidden*
+
+# ============ PROJECT SPECIFIC ============
+
+# Compiled backend binary
+backend/cmd/server/server
+backend/cmd/server/server.exe
+
+# Go sum file (optional - some prefer to keep it)
+# backend/go.sum
+
+# Frontend service worker
+frontend/src/service-worker.js
+frontend/src/serviceWorker.js
+
+# React build info
+frontend/.cache/
+frontend/.next/
+frontend/out/
+
+# Test coverage
+frontend/.nyc_output/
+backend/coverage.txt
+backend/coverage.out
+
+# ============ DEVELOPMENT ============
+
+# Debug files
+debug/
+debug.log
+
+# Profiling
+*.prof
+*.pprof
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# ============ CI/CD ============
+
+# CI/CD temporary files
+.github/workflows/*.log
+.gitlab-ci-local/
+
+# ============ DOCKER (Optional) ============
+
+# Docker files (uncomment if using Docker)
+# docker-compose.override.yml
+# .dockerignore
+
+# ============ DEPLOYMENT ============
+
+# Deployment configs (keep these secret)
+*.production.env
+deploy/secrets/
+k8s/secrets/
+
+# ============ END ============
